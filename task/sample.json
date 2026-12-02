@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "revision": 2,
+    "starts": 20,
+    "checks": [
+      "disk",
+      "boot"
+    ]
+  },
+  "device": {
+    "id": "desk-1",
+    "groups": [
+      "workshop",
+      "demo"
+    ]
+  },
+  "exceptions": [
+    {
+      "id": "e-1",
+      "group": "workshop",
+      "check": "boot",
+      "start": 20,
+      "end": 30
+    }
+  ],
+  "revision": {
+    "groups": [
+      "g1",
+      "g2"
+    ],
+    "reviewers": [
+      "p1",
+      "p2"
+    ],
+    "change": {
+      "kind": "renew",
+      "device": "desk-1",
+      "reviewer": "p2"
+    }
+  }
+}
